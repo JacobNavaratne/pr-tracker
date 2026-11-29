@@ -19,7 +19,7 @@ unreachable or the links don't resolve, the site gracefully falls back to the fr
 `GH_TOKEN` (or `GITHUB_TOKEN`) environment variable to raise the GitHub API rate limit.
 
 The navbar is not duplicated here — `npm run build` downloads
-[`Navbar.astro` from the Personal-Website repo](https://github.com/SmartSparkCoding/Personal-Website/blob/main/src/components/Navbar.astro)
+[`Navbar.astro` from the Personal-Website repo](https://github.com/JacobNavaratne/Personal-Website/blob/main/src/components/Navbar.astro)
 into `src/components/generated/` (gitignored) and uses that file directly, so it stays in sync with
 the main site. Relative links are made absolute for the `pr.` subdomain and the self-linking
 "PR Tracker" item is dropped. If the fetch fails, a committed fallback navbar is used.
@@ -68,7 +68,7 @@ npm run dev
 
 ## Deploying
 
-[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSmartSparkCoding%2Fpr-tracker)
+[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FJacobNavaratne%2Fpr-tracker)
 
 Connect the repository to Vercel — every push to `main` triggers a rebuild. Optionally add a
 `GH_TOKEN` secret to avoid GitHub API rate limits during builds.

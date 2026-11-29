@@ -4,8 +4,8 @@ description: "A sample entry that shows how to track a pull request. Replace or 
 date: "2026-08-01"
 time: "14:30"
 site: "Bragging Rights"
-repoLink: "https://github.com/SmartSparkCoding/braggingrights"
-prLink: "https://github.com/SmartSparkCoding/braggingrights/pull/1"
+repoLink: "https://github.com/JacobNavaratne/braggingrights"
+prLink: "https://github.com/JacobNavaratne/braggingrights/pull/1"
 tags:
   - example
   - flask

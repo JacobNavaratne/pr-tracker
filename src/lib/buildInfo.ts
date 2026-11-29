@@ -11,7 +11,7 @@ function getCommitHash(): string | null {
 
 function getCommitUrl(hash: string | null): string | null {
   if (!hash) return null;
-  return `https://github.com/SmartSparkCoding/pr-tracker/commit/${hash}`;
+  return `https://github.com/JacobNavaratne/pr-tracker/commit/${hash}`;
 }
 
 export interface BuildInfo {
