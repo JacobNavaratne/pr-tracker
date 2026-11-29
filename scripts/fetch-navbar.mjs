@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const SOURCE_URL =
-  'https://raw.githubusercontent.com/SmartSparkCoding/Personal-Website/main/src/components/Navbar.astro';
+  'https://raw.githubusercontent.com/JacobNavaratne/Personal-Website/main/src/components/Navbar.astro';
 
 const DIR = fileURLToPath(new URL('../src/components/generated/', import.meta.url));
 const OUT_FILE = path.join(DIR, 'Navbar.astro');
